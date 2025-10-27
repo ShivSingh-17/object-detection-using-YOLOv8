@@ -16,6 +16,7 @@ This project implements real-time object detection using YOLOv8, achieving [80-8
 - Python 3.x
 - PyTorch
 - OpenCV
+- Google Colab
 
 ## Installation
 pip install ultralytics opencv-python
