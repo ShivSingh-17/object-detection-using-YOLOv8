@@ -67,4 +67,4 @@ MIT License
 ## Resources
 - Ultralytics Docs: https://docs.ultralytics.com
 - Roboflow Universe: https://universe.roboflow.com
-- GitHub Repo: []
+- GitHub Repo: [https://github.com/ShivSingh-17/object-detection-using-YOLOv8/tree/main]
